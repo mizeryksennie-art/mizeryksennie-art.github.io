@@ -1,6 +1,15 @@
 # mizeryksennie-art.github.io
 
 - `/app-ads.txt` AdMob, for all games of Neon Strike Games
-- `/corn-ragnarok/privacy/` privacy policy of Corn Ragnarok, a copy of `store/privacy-en.html` in the game repo: change both together
+- `/<game>/privacy/` the privacy policy of a game. Each page is a copy of a file in the private repo of that game: change both together
 
-The pages collect nothing.
+| Page | The original |
+|---|---|
+| `/it-wasnt-us/privacy/` | it-wasnt-us, `site/privacy/index.html` |
+| `/not-a-cat/privacy/` | not-a-cat, `site/privacy/index.html` |
+| `/one-bad-bean/privacy/` | one-bad-bean, `site/privacy/index.html` |
+| `/axe-to-grind/privacy/` | axe-and-goblins, `site/privacy/index.html` |
+| `/sanctum-of-ash/privacy/` | Sanctum2D, `site/privacy/index.html` |
+| `/corn-ragnarok/privacy/` | corn_defence, `store/privacy-en.html` |
+
+The addresses are in the games, in AdMob and in the stores: never move or rename a page. The pages collect nothing.
