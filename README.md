@@ -8,6 +8,7 @@
 | `/it-wasnt-us/privacy/` | it-wasnt-us, `site/privacy/index.html` |
 | `/not-a-cat/privacy/` | not-a-cat, `site/privacy/index.html` |
 | `/one-bad-bean/privacy/` | one-bad-bean, `site/privacy/index.html` |
+| `/bad-hand-day/privacy/` | bad-hand-day, `site/privacy/index.html` |
 | `/axe-to-grind/privacy/` | axe-and-goblins, `site/privacy/index.html` |
 | `/sanctum-of-ash/privacy/` | Sanctum2D, `site/privacy/index.html` |
 | `/corn-ragnarok/privacy/` | corn_defence, `store/privacy-en.html` |
