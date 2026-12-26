@@ -12,6 +12,7 @@
 | `/whose-puppy/privacy/` | whose-puppy, `site/privacy/index.html` |
 | `/bad-hand-day/privacy/` | bad-hand-day, `site/privacy/index.html` |
 | `/he-hasnt-eaten/privacy/` | he-hasnt-eaten, `site/privacy/index.html` |
+| `/not-next-to-me/privacy/` | not-next-to-me, `site/privacy/index.html` |
 | `/axe-to-grind/privacy/` | axe-and-goblins, `site/privacy/index.html` |
 | `/sanctum-of-ash/privacy/` | Sanctum2D, `site/privacy/index.html` |
 | `/corn-ragnarok/privacy/` | corn_defence, `store/privacy-en.html` |
