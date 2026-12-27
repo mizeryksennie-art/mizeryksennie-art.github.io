@@ -17,4 +17,6 @@
 | `/sanctum-of-ash/privacy/` | Sanctum2D, `site/privacy/index.html` |
 | `/corn-ragnarok/privacy/` | corn_defence, `store/privacy-en.html` |
 
+`/it-wasnt-us/play/` the demo of It Wasn't Us for publishers: 30 levels of 80, no ads, hidden from search. Made in the repo it-wasnt-us by `node tools/demo.mjs`, never changed here by hand. It collects nothing either; the progress stays in the browser of the player.
+
 The addresses are in the games, in AdMob and in the stores: never move or rename a page. The pages collect nothing.
