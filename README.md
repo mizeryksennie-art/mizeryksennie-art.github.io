@@ -10,6 +10,7 @@
 | `/one-bad-bean/privacy/` | one-bad-bean, `site/privacy/index.html` |
 | `/what-cat/privacy/` | what-cat, `site/privacy/index.html` |
 | `/whose-puppy/privacy/` | whose-puppy, `site/privacy/index.html` |
+| `/where-did-he-go/privacy/` | where-did-he-go, `site/privacy/index.html` |
 | `/bad-hand-day/privacy/` | bad-hand-day, `site/privacy/index.html` |
 | `/he-hasnt-eaten/privacy/` | he-hasnt-eaten, `site/privacy/index.html` |
 | `/not-next-to-me/privacy/` | not-next-to-me, `site/privacy/index.html` |
